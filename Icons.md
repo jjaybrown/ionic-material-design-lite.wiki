@@ -2,6 +2,8 @@ Iconography is an important part in developing an intuitive application. To aid 
 
 Instead of using `ion-ios-heart` or `ion-android-heart` you can just use `ion-heart` and the icon is updated accordingly for each platform it's viewed on.
 
+## Additional Icons for Material Design -outline
+
 There are also a number of additional icons to allow the use of `-outline` icons found in Material Design and a corresponding `-outline` icon for iOS. The following classes will also update to reflect the platform's expectations:
 
  `ion-plus-circle-outline`
