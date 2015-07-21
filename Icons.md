@@ -4,7 +4,7 @@ Instead of using `ion-ios-heart` or `ion-android-heart` you can just use `ion-he
 
 ## Additional Icons for Material Design -outline
 
-There are also a number of additional icons to allow the use of `-outline` icons found in Material Design and a corresponding `-outline` icon for iOS. The following classes will also update to reflect the platform's expectations:
+There are also a number of additional icons to allow the use of `-outline` icons found in Material Design and a corresponding `-outline` icon for iOS. The following new classes will update to reflect the platform's expectations:
 
  `ion-plus-circle-outline`
 
