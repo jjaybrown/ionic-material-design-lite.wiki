@@ -18,3 +18,17 @@ So we add these 2 classes `mdl-js-button mdl-js-ripple-effect` to your button el
 `mdl-js-button` tells Material Design Lite you want to include your button as a Material component, which means it gets registered automatically with MDLs Component Handler. This adds all the nice  Material goodness. 
 
 `mdl-js-ripple-effect` enables the "Ripple" component registered with MDLs Component Handler. This adds additional CSS classes and creates a couple wrapping elements to contain the actual effect.
+
+## Disable Ripple effect by default
+You may not want the Material Design ripple applied by default to your buttons, you can disable the effect app wide by adding the following into your app config:
+
+    angular.module('awesome-app', ['ionic']).config(function ($ionicMaterialConfigProvider) {
+
+        $ionicMaterialConfigProvider.useMaterialRipple = false;
+
+    }).run();
+
+
+You might also want to force the Material Design ripple effect onto some buttons within your application, add `force-ripple` as an attribute to your button markup. 
+
+`<button class="button button-positive" force-ripple>Ripple Button</button>`
