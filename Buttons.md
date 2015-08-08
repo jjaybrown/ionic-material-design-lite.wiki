@@ -28,7 +28,7 @@ You may not want the Material Design ripple applied by default to your buttons, 
 
     }).run();
 
-
+### Force Ripple Effect
 You might also want to force the Material Design ripple effect onto some buttons within your application, add `force-ripple` as an attribute to your button markup. 
 
 `<button class="button button-positive" force-ripple>Ripple Button</button>`
